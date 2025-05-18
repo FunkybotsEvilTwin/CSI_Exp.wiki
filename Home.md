@@ -12,12 +12,14 @@ ZeeByeZon has introduced a new "drill-down" mode for alternative folder navigati
 
 1. Assign `ToggleFolderView` to a button and trigger it.
    - This will show all tracks routed directly to the master, hiding any folder children.
-   - Unlike the existing folder zone, other top-level tracks remain visible on the surface.
+   - Unlike the existing Folder zone, other top-level tracks remain visible on the surface.
 
 Example 1:
 ```
 Zone Home
-    User      ToggleFolderView
+
+    Enter     ToggleFolderView
+    Cancel    ExitCurrentFolder
 ```
 
 2. Use the `TrackEnterFolder` action on any folder parent track to drill down into that folder.
@@ -27,8 +29,8 @@ Zone Home
 Example 2:
 ```
 Zone Track
-    Enter     TrackEnterFolder
-    Cancel    ExitCurrentFolder
+
+    Select|                  TrackEnterFolder HoldDelay=1000
 ```
 
 ## Fixes for Surface Follows Track Selection, ToggleScrollLink, and ScrollLink
