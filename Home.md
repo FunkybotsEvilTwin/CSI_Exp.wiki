@@ -66,7 +66,8 @@ The MoveEditCursor action now supports a new Beat option, in addition to the exi
 
 Example:
 ```
-//  JogWheel  
+Zone Home
+
     JogWheel                         MoveEditCursor Bar   
     Option+JogWheel                  MoveEditCursor Beat    // New  
     Marker+JogWheel                  MoveEditCursor Marker  
