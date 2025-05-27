@@ -25,7 +25,7 @@ When using DoublePress, the first action always fires immediately on press, and 
 Example usage:
 ```
 Zone Home  
-    OnInitialization            SetDoublePressTime 500    // if you want to change from 400ms default  
+    OnInitialization            SetDoublePressTime 500      // if you want to change from 400ms default  
 
     Stop                        Stop  
     DoublePress+Stop            Reaper 40042 Feedback=No    // Go to start of project
