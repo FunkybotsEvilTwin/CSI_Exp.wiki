@@ -6,7 +6,77 @@ This Wiki will be used as a draft space to explain features exclusively in CSI E
 
 # Changes in Current Exp Builds
 
-## New ToggleFolderView, TrackEnterFolder, and ExitCurrentFolder Functionality
+## Improvement: MCU/X-Touch Meters
+
+The MCU/X-Touch channel meter code has been improved. Expect better calibration with the MCU spec, and improved behavior with steady-state signals for a much better overall metering experience.  
+**Contributor:** Roy
+
+**Important Note:**  
+This is designed so that it will be easy to adjust the mapping to the LEDs. Please test it out and post your experiences. For example: does the transition from green to orange happen too early, or does it feel right?
+  
+**If sharing feedback or requesting tweaks: please let us know which surface you're using.** There’s a chance we may calibrate differently for different surfaces via a property.
+
+## New Feature: DoublePress Modifier and SetDoublePressTime Action
+
+**DoublePress** allows any button to respond to a double-press. The default double-press window is 400ms, but you can change this using the SetDoublePressTime action.  
+When using DoublePress, the first action always fires immediately on press, and the second action fires if the button is pressed again within the double-press window.  
+**Contributor:** gaabora
+
+Example usage:
+```
+Zone Home  
+    OnInitialization     SetDoublePressTime 500    // if you want to change from 400ms default  
+    Stop                        Stop  
+    DoublePress+Stop            Reaper 40042 Feedback=No    // Go to start of project
+```
+
+## New Feature: RunCount Property
+
+Instead of duplicating a line multiple times in zone files to run an action repeatedly, you can now use the new RunCount property to specify how many times an action should run.  
+**Contributor:** gaabora
+
+Example:
+```
+Zone Home  
+    Shift+Up                    Reaper 41327 RunCount=5     // Increase selected track height a little (run 5 times)  
+    Shift+Down                  Reaper 41328 RunCount=5     // Decrease selected track height a little (run 5 times)  
+```
+
+Previously, this would have required five separate lines for each press:
+```
+Zone Home  
+    Shift+Up                    Reaper 41327  
+    Shift+Up                    Reaper 41327  
+    Shift+Up                    Reaper 41327  
+    Shift+Up                    Reaper 41327  
+    Shift+Up                    Reaper 41327  
+
+    Shift+Down                  Reaper 41328  
+    Shift+Down                  Reaper 41328  
+    Shift+Down                  Reaper 41328  
+    Shift+Down                  Reaper 41328  
+    Shift+Down                  Reaper 41328  
+```
+
+## New Feature: MoveEditCursor Beat Option
+
+The MoveEditCursor action now supports a new Beat option, in addition to the existing Bar and Marker options.  
+**Contributor:** funkybot
+
+Example:
+```
+//  JogWheel  
+    JogWheel                         MoveEditCursor Bar   
+    Option+JogWheel                  MoveEditCursor Beat    // New  
+    Marker+JogWheel                  MoveEditCursor Marker  
+```
+
+## Fix: Hold Actions on Mac
+
+Hold actions, which stopped working in the last Exp build, have been fixed.  
+**Contributor:** gaabora
+
+## New Feature: ToggleFolderView, TrackEnterFolder, and ExitCurrentFolder Functionality
 
 ZeeByeZon has introduced a new "drill-down" mode for alternative folder navigation. To use this feature:
 
