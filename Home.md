@@ -39,6 +39,7 @@ Instead of duplicating a line multiple times in zone files to run an action repe
 Example:
 ```
 Zone Home  
+
     Shift+Up                    Reaper 41327 RunCount=5     // Increase selected track height a little (run 5 times)  
     Shift+Down                  Reaper 41328 RunCount=5     // Decrease selected track height a little (run 5 times)  
 ```
@@ -46,6 +47,7 @@ Zone Home
 Previously, this would have required five separate lines for each press:
 ```
 Zone Home  
+
     Shift+Up                    Reaper 41327  
     Shift+Up                    Reaper 41327  
     Shift+Up                    Reaper 41327  
