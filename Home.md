@@ -80,38 +80,6 @@ Zone Home
 Hold actions, which stopped working in the last Exp build, have been fixed.  
 **Contributor:** gaabora
 
-## New Feature: ToggleFolderView, TrackEnterFolder, and ExitCurrentFolder Functionality
-
-ZeeByeZon has introduced a new "drill-down" mode for alternative folder navigation. To use this feature:
-
-1. Assign `ToggleFolderView` to a button and trigger it.
-   - This will show all tracks routed directly to the master, hiding any folder children.
-   - Unlike the existing Folder zone, other top-level tracks remain visible on the surface.
-
-Example 1:
-```
-Zone Home
-
-    Enter     ToggleFolderView
-    Cancel    ExitCurrentFolder
-```
-
-2. Use the `TrackEnterFolder` action on any folder parent track to drill down into that folder.
-   - In this mode, the parent track itself will not be visible.
-   - To navigate out of the folder, use the `ExitCurrentFolder` action.
-
-Example 2:
-```
-Zone Track
-
-    Select|                  TrackEnterFolder HoldDelay=1000
-```
-
-## Fixes for Surface Follows Track Selection, ToggleScrollLink, and ScrollLink
-
-Various fixes have been made to the `Surface follows track selection` feature, as well as to `ScrollLink` and `ToggleScrollLink`. These improvements address previous inconsistencies and should provide more reliable navigation.
-
-
 ### Debugging Code
 Gaabora's added zone debugging code. If there are any typos in your zone files, legacy actions or properties, or incorrectly configured actions, you'll see a ReaConsole window pop up at launch advising you of the errors. 
 
