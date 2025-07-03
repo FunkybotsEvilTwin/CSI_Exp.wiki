@@ -24,7 +24,7 @@ Contributors: jrauber.av (concept), Roy, funkybot.
 
 The standard CSI actions `TrackSolo`, `TrackMute`, and `TrackRecordArm` affect only the channel where the action is triggered, regardless of track selection (i.e. "unique" behavior). These "single" actions remain unchanged.
 
-New plural actions—`TracksSolo`, `TracksMute`, and `TracksRecordArm`—are now available to match Reaper’s Quick Group behavior. When multiple tracks are selected, these actions will solo, mute, or arm all selected tracks at once. Additionally, if you have tracks selected and trigger one of these actions on a *non-selected* channel, the selected tracks will follow the state of the one you triggered from, just like Reaper.
+New plural actions—`TracksSolo`, `TracksMute`, and `TracksRecordArm`—are now available to match Reaper’s Quick Group behavior. When multiple tracks are selected and one of these actions is fired on a selected track, it will solo, mute, or arm all selected tracks at once. If multiple tracks are selected and the action gets fired on a non-selected channel, only that channel is affected, mimicking Reaper's Quick Group behavior.
 
 You can set these new actions as your primary Solo/Mute/Arm behaviors, or assign them to modifiers as needed. This makes it easy to match Fader and Pan grouping as well. 
 
