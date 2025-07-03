@@ -8,7 +8,9 @@ This Wiki will be used as a draft space to explain features exclusively in CSI E
 
 ## New: ClipDetection=Precise Property
 
-If you’re using the `MCUVUMeter` or `QConMasterVUMeter` widgets, there’s a new `ClipDetection=Precise` property. By default, fast transient peaks that cause a clip may not always be reported on the control surface. Enabling `ClipDetection=Precise` gives you much more accurate clip detection. **Note:** If you have Reaper’s Meter Preference for "Sticky Clip Indicators" enabled, this property will override it—clip indicators will automatically clear.  
+If you’re using the `MCUVUMeter` or `QConMasterVUMeter` widgets, there’s a new `ClipDetection=Precise` property. By default, fast transient peaks that cause a clip may not always be reported on the control surface. Enabling `ClipDetection=Precise` gives you much more accurate clip detection. 
+
+**Important Note:** If you have Reaper’s Meter Preference for "Sticky Clip Indicators" enabled, this property will override it—clip indicators will automatically clear.  
 
 ```
 Zone Track
