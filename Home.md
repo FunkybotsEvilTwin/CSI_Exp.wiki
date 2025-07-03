@@ -66,6 +66,7 @@ Contributor: Funkybot
 
 CSI now includes full support for the iCON V1M control surface, which features color displays and two sets of display rows (Upper and Lower). The new `FB_iCON_V1MDisplayUpper` and `FB_iCON_V1MDisplayLower` feedback processors handle color updates for the Icon V1M. `FB_iCON_V1XDisplayUpper` and `FB_iCON_V1XDisplayLower` feedback processors exist for use on the iCON V1M Extender.
 
+Contributor: jrauber.av
 ---
 
 ## Improved: Auto Track Coloring for XTouch, iCON, Asparion Surfaces
