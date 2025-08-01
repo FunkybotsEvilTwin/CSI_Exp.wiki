@@ -6,6 +6,16 @@ This Wiki will be used as a draft space to explain features exclusively in CSI E
 
 # Changes in Current Exp Builds
 
+## SetXTouchDisplayColors Now Clear on Shutdown
+Simple fix: the SetXTouchDisplayColors action now clears on shutdown. If you were in a Sends zone, for example, and Shutdown Reaper, you may have had Cyan linger on the displays after shutdown. That's now been resolved.
+
+Contributor: Funkybot
+
+## MeterMode=MCU Always Uses Reduced MIDI Traffic
+This change restores the "only send meter values on change" behavior for MeterMode=MCU, drastically cutting back on MIDI traffic.
+
+Contributor: Funkybot
+
 ## New: ClipDetection=Precise Property
 
 If you’re using the `MCUVUMeter` or `QConMasterVUMeter` widgets, there’s a new `ClipDetection=Precise` property. By default, fast transient peaks that cause a clip may not always be reported on the control surface. Enabling `ClipDetection=Precise` gives you much more accurate clip detection. 
